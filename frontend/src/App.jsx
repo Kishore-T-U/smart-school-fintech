@@ -217,16 +217,37 @@ function App() {
     return Math.round((present / total) * 100);
   }
 
-  // --- UI RENDERERS ---
+ // --- UI RENDERERS ---
   if (!currentUser) {
     return (
       <div className="login-container">
         <div className="login-box">
           <h2>🌌 Omni-Reality Campus</h2>
           <p>Enter your institutional email to access your dashboard.</p>
-          <input type="email" placeholder="e.g., student@omni.edu" value={loginEmail} onChange={(e) => setLoginEmail(e.target.value)} className="login-input" />
+          
+          <input 
+            type="email" 
+            placeholder="e.g., student@omni.edu" 
+            value={loginEmail} 
+            onChange={(e) => setLoginEmail(e.target.value)} 
+            className="login-input" 
+          />
+          
           <button onClick={handleLogin} className="login-button">Secure Login</button>
+          
           {loginError && <p className="error-text">{loginError}</p>}
+
+          {/* --- NEW: Demo Emails Hint Box --- */}
+          <div style={{marginTop: '25px', padding: '15px', backgroundColor: '#f1f5f9', borderRadius: '8px', fontSize: '0.9rem', textAlign: 'left', border: '1px solid #cbd5e1'}}>
+            <strong style={{color: '#334155'}}>🧪 Test the Dashboards:</strong>
+            <ul style={{margin: '8px 0 0 0', paddingLeft: '20px', color: '#475569', lineHeight: '1.6'}}>
+              <li><strong>Student:</strong> student@omni.edu</li>
+              <li><strong>Teacher:</strong> teacher@omni.edu</li>
+              <li><strong>Admin:</strong> admin@omni.edu</li>
+              <li><strong>Parent:</strong> parent@omni.edu</li>
+            </ul>
+          </div>
+
         </div>
       </div>
     )
