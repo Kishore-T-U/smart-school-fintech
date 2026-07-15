@@ -1,0 +1,424 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a2333;
+  color: white;
+  padding: 10px 30px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.wallet-badge {
+  background-color: #3b82f6;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+}
+
+.main-content {
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.chat-container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+}
+
+button {
+  background-color: #10b981;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #059669;
+}
+
+.doubt-input {
+  width: 90%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 15px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.ask-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.ai-response-box {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #f8fafc;
+  border-left: 4px solid #3b82f6;
+  text-align: left;
+  border-radius: 0 8px 8px 0;
+}
+
+.ai-response-box h4 {
+  margin-top: 0;
+  color: #1e293b;
+}
+
+.persona-selector {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.dropdown {
+  padding: 8px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-left: 10px;
+  background-color: #f8fafc;
+}
+
+.persona-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.persona-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #3b82f6;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.persona-selector-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+/* Tab Menu Styles */
+.tab-menu {
+  display: flex;
+  justify-content: center;
+  background-color: #2d3748;
+  padding: 10px;
+  gap: 15px;
+}
+
+.tab-menu button {
+  background-color: transparent;
+  margin-top: 0;
+  padding: 10px 20px;
+  font-size: 1rem;
+  opacity: 0.7;
+  transition: all 0.3s ease;
+}
+
+.tab-menu button:hover {
+  background-color: #4a5568;
+  opacity: 1;
+}
+
+.tab-menu button.active-tab {
+  background-color: #3b82f6;
+  opacity: 1;
+  box-shadow: inset 0 -3px 0 white;
+}
+
+/* Canteen Grid */
+.canteen-container, .dashboard-view {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 800px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.canteen-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.canteen-item {
+  border: 1px solid #e2e8f0;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  width: 150px;
+}
+
+.item-icon {
+  font-size: 3rem;
+}
+
+.buy-button {
+  background-color: #f59e0b;
+  width: 100%;
+}
+
+.buy-button:hover {
+  background-color: #d97706;
+}
+
+/* Ledger Styles */
+.ledger-table {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.ledger-row {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+  padding: 15px;
+  background-color: #f8fafc;
+  border-radius: 6px;
+  border-left: 4px solid #cbd5e1;
+}
+
+.earn-text { color: #10b981; font-weight: bold; width: 100px; }
+.spend-text { color: #ef4444; font-weight: bold; width: 100px; }
+.ledger-desc { color: #475569; }
+
+/* Fix for invisible title */
+.brand-title {
+  color: #ffffff;
+  margin: 0;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logout-button {
+  background-color: #ef4444;
+  margin-top: 0;
+  padding: 8px 15px;
+}
+
+.logout-button:hover {
+  background-color: #b91c1c;
+}
+
+/* Login Screen Styles */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #1a2333;
+}
+
+.login-box {
+  background-color: white;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-box h2 {
+  color: #1a2333;
+}
+
+.login-input {
+  width: 90%;
+  padding: 12px;
+  margin: 20px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.login-button {
+  width: 100%;
+  background-color: #3b82f6;
+  margin-top: 0;
+}
+
+.error-text {
+  color: #ef4444;
+  font-size: 0.9rem;
+  margin-top: 15px;
+}
+
+.demo-hint {
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+  font-size: 0.85rem;
+  color: #64748b;
+  text-align: left;
+}
+
+.parent-summary-card {
+  background-color: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* Admin Dashboard Styles */
+.admin-stats-grid {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.stat-card {
+  flex: 1;
+  background-color: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+}
+
+.highlight-card {
+  background-color: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1e293b;
+  margin: 10px 0;
+}
+
+.tx-id {
+  font-family: monospace;
+  color: #64748b;
+  width: 90px;
+}
+
+.upload-container {
+  background-color: #f8fafc;
+  border: 2px dashed #cbd5e1;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* ERP Data Table */
+.erp-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  background-color: white;
+}
+
+.erp-table th, .erp-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.erp-table th {
+  background-color: #f8fafc;
+  font-weight: bold;
+  color: #475569;
+}
+
+.erp-table tr:hover {
+  background-color: #f1f5f9;
+}
+
+/* Smart Filter Bar */
+.filter-bar {
+  display: flex;
+  gap: 20px;
+  background-color: #f8fafc;
+  padding: 15px 20px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 20px;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filter-group select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  background-color: white;
+  font-weight: bold;
+  color: #334155;
+  cursor: pointer;
+}
+
+.section-badge {
+  background-color: #e0e7ff;
+  color: #3730a3;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+/* Teacher Dashboard Styles */
+.teacher-grid {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.teacher-roster {
+  flex: 1;
+}
+
+.teacher-feed {
+  flex: 1;
+  background-color: #f8fafc;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.subtitle {
+  color: #64748b;
+  margin-top: -10px;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+}
